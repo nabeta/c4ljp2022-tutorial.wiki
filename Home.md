@@ -33,7 +33,7 @@ https://docs.google.com/spreadsheets/d/14vDxRd1e0r1sm1iV5M3Hu0OiBXrY2Esa73QtWfwK
 
 ## 新着図書の簡易検索
 
-以下の行を、Webページのファイル（README.mdなど）の先頭に追加してください。
+以下の行を、Webページのファイル（README.mdなど）の先頭に追加してください。[List.js](https://listjs.com/)を読み込んでいます。
 
 ```
 <script src="https://cdn.jsdelivr.net/npm/tify@0.27.0/dist/tify.js"></script>
