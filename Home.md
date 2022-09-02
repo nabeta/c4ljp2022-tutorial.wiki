@@ -23,8 +23,8 @@ https://docs.google.com/spreadsheets/d/14vDxRd1e0r1sm1iV5M3Hu0OiBXrY2Esa73QtWfwK
     <!-- _data フォルダの books.csv からデータを取り出す -->
     {% for book in site.data.books %}
       <li>
-        <!-- books.csv の title 列のデータを表示 -->
-        <p>{{ book.title }}</p>
+        <!-- books.csv の title 列と url 列のデータを表示 -->
+        <p class="title"><a href="{{ book.url }}">{{ book.title }}</a></p>
       </li>
     {% endfor %}
   </ul>
@@ -65,8 +65,8 @@ var userList = new List('books', options);
     <!-- _data フォルダの books.csv からデータを取り出す -->
     {% for book in site.data.books %}
       <li>
-        <!-- books.csv の title 列のデータを表示 -->
-        <p class="title">{{ book.title }}</p>
+        <!-- books.csv の title 列と url 列のデータを表示 -->
+        <p class="title"><a href="{{ book.url }}">{{ book.title }}</a></p>
       </li>
     {% endfor %}
   </ul>
