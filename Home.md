@@ -9,6 +9,8 @@
 
 ## 資料CSVファイルのサンプル
 
+以下のファイルを"books.csv"という名前でダウンロードし、適宜内容を変更した上で、ご自分のGitHub Pagesの`_data`フォルダにアップロードしてください。
+
 https://docs.google.com/spreadsheets/d/14vDxRd1e0r1sm1iV5M3Hu0OiBXrY2Esa73QtWfwKjf0/edit?usp=sharing
 
 ## 新着図書の一覧表示
