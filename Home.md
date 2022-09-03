@@ -1,5 +1,9 @@
 # Code4Lib JAPAN カンファレンス 2022 チュートリアル
 
+## 発表スライド
+
+https://docs.google.com/presentation/d/1BVckjxA0BFw2idWGAU6Rxv0UDC1suJnNW_yeTk1AOMU/edit?usp=sharing
+
 ## Jekyllのテンプレート
 
 - https://github.com/topics/jekyll-theme
